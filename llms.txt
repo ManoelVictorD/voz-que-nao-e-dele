@@ -1,0 +1,5 @@
+# Voz que Não É Dele
+
+Protocolo familiar contra o falso familiar com voz simulada por IA Aplicada: palavra-código, perguntas da família e pausa antes do Pix.
+
+Fonte do caso: Santander via DP Tech Trends, dezembro/2026; análise de mercado de 22/12/2026. Demonstração: https://manoelvictord.github.io/voz-que-nao-e-dele/ Código: https://github.com/ManoelVictorD/voz-que-nao-e-dele

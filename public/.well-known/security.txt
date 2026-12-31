@@ -1,0 +1,4 @@
+Contact: https://github.com/ManoelVictorD/voz-que-nao-e-dele/security/advisories/new
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: pt, en
+Canonical: https://manoelvictord.github.io/voz-que-nao-e-dele/.well-known/security.txt

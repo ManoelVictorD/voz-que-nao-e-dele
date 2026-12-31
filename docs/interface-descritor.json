@@ -1,0 +1,27 @@
+{
+  "nome": "voz-que-nao-e-dele",
+  "tipo_interface": "Automação/IA",
+  "secoes": [
+    "telefone",
+    "formulario",
+    "veredito"
+  ],
+  "header_nav": "coluna-estreita",
+  "cards": {
+    "geometria": "bolha-telefone",
+    "raio": "26px",
+    "sombra": "suave",
+    "colunas": 1
+  },
+  "tipografia": {
+    "display": "Georgia",
+    "corpo": "Verdana",
+    "escala": "1.2"
+  },
+  "espacamento": {
+    "ritmo": "16px",
+    "container": "880px"
+  },
+  "grafico": "nenhum",
+  "rolagem": "pagina-curta"
+}

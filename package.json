@@ -1,0 +1,27 @@
+{
+  "name": "voz-que-nao-e-dele",
+  "version": "1.0.0",
+  "description": "Protocolo familiar contra o falso familiar com voz simulada por IA Aplicada: palavra-código, perguntas da família e pausa antes do Pix.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Manoel Victor Duarte",
+  "bin": {
+    "voz-que-nao-e-dele": "bin/voz-que-nao-e-dele.mjs"
+  },
+  "scripts": {
+    "design-lint": "node scripts/design-lint.mjs",
+    "test": "node --test tests/nucleo.test.js tests/ui.test.js tests/qualidade.test.js",
+    "check": "node scripts/check.mjs",
+    "fuzz": "node scripts/fuzz.mjs",
+    "mutation": "node scripts/mutation.mjs",
+    "coverage": "node --experimental-test-coverage --test-coverage-include='src/lib/nucleo.js' --test-coverage-lines=90 --test-coverage-branches=75 --test-coverage-functions=90 --test tests/nucleo.test.js tests/ui.test.js tests/qualidade.test.js",
+    "gate-visual": "node scripts/gate-visual.mjs",
+    "lint": "node scripts/lint.mjs",
+    "typecheck": "node scripts/typecheck.mjs",
+    "perf-budget": "node scripts/perf-budget.mjs",
+    "console-check": "node scripts/console-check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
