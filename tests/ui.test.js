@@ -21,7 +21,8 @@ test("identidade propria e alvos de toque", () => {
 });
 
 test("estados carregando, vazio e erro com recuperacao", () => {
-  assert.match(main, /carregando:/);
+  assert.match(main, /estado\.textContent="Estado: carregando:/);
+  assert.ok(!main.includes(";stado."));
   assert.match(main, /aria-busy/);
   assert.match(main, /erro ao analisar\. Corrija os campos e tente de novo/);
   assert.match(html, /Nenhuma análise ainda/);
