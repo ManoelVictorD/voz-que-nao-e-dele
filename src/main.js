@@ -17,7 +17,7 @@ function mostrar(r){ultimo=r;$("vazio").hidden=true;$("painel").hidden=false;$("
  progresso();$("estado").textContent="Estado: análise concluída localmente. "+r.resumo;}
 function progresso(){const caixas=[...document.querySelectorAll("#roteiro input")];const feitos=caixas.filter((c)=>c.checked).length;
  $("progresso").textContent=caixas.length?"Progresso do roteiro: "+feitos+" de "+caixas.length+" passos.":"";}
-function analisarAgora(){try{mostrar(nucleo.analisar(lerFormulario()));}catch(erro){$("estado").textContent="Estado: erro ao analisar. "+String(erro.message||erro);}}
+function analisarAgora(){const estado=$("estado");estado.setAttribute("aria-busy","true");stado.textContent="Estado: carregando: conferindo numero, palavra-codigo e pausa antes do veredito.";requestAnimationFrame(()=>{try{mostrar(nucleo.analisar(lerFormulario()));}catch(erro){estado.textContent="Estado: erro ao analisar. Corrija os campos e tente de novo; nenhuma transferencia foi feita. "+String(erro.message||erro);}finally{estado.removeAttribute("aria-busy");}});}
 document.querySelectorAll("[data-exemplo]").forEach((b)=>b.addEventListener("click",()=>{preencher(EXEMPLOS[b.dataset.exemplo]);analisarAgora();}));
 $("formulario").addEventListener("submit",(e)=>{e.preventDefault();analisarAgora();});
 $("limpar").addEventListener("click",()=>{$("painel").hidden=true;$("vazio").hidden=false;ultimo=null;$("estado").textContent="Estado: resultado limpo. Nenhum dado foi enviado a lugar algum.";});

@@ -63,3 +63,17 @@ a{color:var(--primary)}
 .layout-estrada .topo{border-bottom:14px dashed var(--accent)}
 @media (max-width:640px){.bloco{padding:var(--s2)}.barra-linha{grid-template-columns:1fr}.nota{font-size:2.4rem}table{font-size:0.82rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+/* Cores forcadas do Windows: o veredito e o roteiro continuam legiveis
+   sem a paleta quente; estado vai em texto, borda e foco. */
+@media (forced-colors: active) {
+  body { background: Canvas; color: CanvasText; }
+  .bloco, .caso, .vazio { background: Canvas; color: CanvasText; border: 1px solid CanvasText; box-shadow: none; }
+  .nota, .classificacao, .progresso { color: CanvasText; }
+  .barra { border: 1px solid CanvasText; background: Canvas; }
+  .barra span { background: Highlight; }
+  .roteiro input[type="checkbox"] { accent-color: Highlight; }
+  button, input, select, textarea { background: ButtonFace; color: ButtonText; border: 1px solid ButtonText; }
+  a { color: LinkText; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+}

@@ -19,7 +19,8 @@
     "lint": "node scripts/lint.mjs",
     "typecheck": "node scripts/typecheck.mjs",
     "perf-budget": "node scripts/perf-budget.mjs",
-    "console-check": "node scripts/console-check.mjs"
+    "console-check": "node scripts/console-check.mjs",
+    "falha-rede": "python3 scripts/falha-rede-check.py"
   },
   "engines": {
     "node": ">=20"
