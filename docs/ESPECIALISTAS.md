@@ -41,3 +41,26 @@ Referencia, decisao e evidencia por departamento, amarrados ao HEAD auditado e r
 | ESP-19 release/supply chain | PASSA | zero dependencia de runtime, actions por SHA com actions.lock e cooldown de dependencias |
 | ESP-20 observabilidade/incidente | PASSA | runbook do protocolo, SLO e drill de rollback exercitado em `docs/` |
 | ESP-21 dados/ML/IA | N/A | sem modelo de ML nem transcricao; superficie inexistente, a defesa e protocolo humano deterministico |
+
+## ESP-08 a ESP-14 em 2027-01-02, Voz que Nao E Dele
+
+Base conferida antes da edicao: f14b1f13a009c0537a2202764f2d8557efaa57df. A
+ferramenta existe para o minuto de panico da ligacao falsa; cada
+disciplina foi lida com esse minuto em mente.
+
+- ESP-08: N/A nomeado. Sem Electron; pagina estatica com service
+  worker, nenhum download gravado por codigo da pagina.
+- ESP-09: N/A nomeado. Nenhum aparelho entregue ou em frota.
+- ESP-10: PASSA. O SLO ganhou o modo leve de panico: nucleo local
+  responde nota, achados e roteiro sem imagem, sem animacao e sem
+  rede, dizendo que esta parcial.
+- ESP-11: N/A nomeado. Sem conta, sem login e sem sessao; a palavra
+  codigo da familia nunca sai do aparelho.
+- ESP-12: PASSA. package.json sem nenhuma dependencia, nem de
+  desenvolvimento; o que roda e JavaScript proprio e API da
+  plataforma, com dependabot cobrindo as actions do CI.
+- ESP-13: N/A nomeado. A analise acontece no navegador de quem
+  recebe a ligacao; nenhum dado de terceiro chega a servidor.
+- ESP-14: PASSA. O teste novo, incluido no script test, executa
+  analisar nos cenarios de risco e seguro, em texto JSON, vazio e
+  nulo, com inventario de instrucoes no cabecalho.

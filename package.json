@@ -10,7 +10,7 @@
   },
   "scripts": {
     "design-lint": "node scripts/design-lint.mjs",
-    "test": "node --test tests/nucleo.test.js tests/ui.test.js tests/qualidade.test.js",
+    "test": "node --test tests/nucleo.test.js tests/ui.test.js tests/qualidade.test.js tests/esp08-14-2027-01-02.test.js",
     "check": "node scripts/check.mjs",
     "fuzz": "node scripts/fuzz.mjs",
     "mutation": "node scripts/mutation.mjs",
